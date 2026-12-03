@@ -1,8 +1,8 @@
 name: 인스타 자동 발행
 on:
   schedule:
-    - cron: "0 3 * * 1-5"    # 12:00 KST 평일 — 차트로 보는 한국
-    - cron: "0 12 * * 1,3,5" # 21:00 KST 월·수·금 — 봄돌
+    - cron: "0 3 * * 1,3,5"  # 12:00 KST 월·수·금 — 차트로 보는 한국
+    - cron: "0 12 * * 2,4"   # 21:00 KST 화·목 — 봄돌
   workflow_dispatch:
     inputs:
       account:
