@@ -49,10 +49,13 @@ except Exception:
     pass
 
 HERE = Path(__file__).resolve().parent
-ENV_PATH = HERE / ".env"
-SCHEDULE_PATH = HERE / "schedule.csv"
-LOG_PATH = HERE / "log.json"
-CACHE_DIR = HERE / "_cache"
+# 계정 여러 개: ACCOUNT=chart 처럼 주면 accounts/<계정>/ 의 account.env·schedule.csv·log.json 을 씀
+ACCOUNT = os.environ.get("ACCOUNT", "").strip()
+ACCT_DIR = HERE.parent / "accounts" / ACCOUNT if ACCOUNT else HERE
+ENV_PATH = ACCT_DIR / ("account.env" if ACCOUNT else ".env")
+SCHEDULE_PATH = ACCT_DIR / "schedule.csv"
+LOG_PATH = ACCT_DIR / "log.json"
+CACHE_DIR = ACCT_DIR / "_cache"
 KST = timezone(timedelta(hours=9))  # 윈도우엔 tzdata 가 없을 수 있어 고정 오프셋 사용
 
 NAME_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})_[^_]+_(.+?)(\.zip)?$")
@@ -235,6 +238,8 @@ def jpeg_size(data):
 def find_posts(env):
     need(env, "POSTS_DIR")
     root = Path(env["POSTS_DIR"]).expanduser()
+    if not root.is_absolute():
+        root = HERE.parent / root
     if not root.is_dir():
         raise Fail(f"POSTS_DIR 폴더가 없어요: {root}")
     start = None

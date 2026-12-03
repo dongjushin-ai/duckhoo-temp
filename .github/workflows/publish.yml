@@ -1,21 +1,63 @@
 name: 인스타 자동 발행
 on:
+  schedule:
+    - cron: "0 3 * * 1-5"    # 12:00 KST 평일 — 차트로 보는 한국
+    - cron: "0 12 * * 1,3,5" # 21:00 KST 월·수·금 — 봄돌
   workflow_dispatch:
     inputs:
-      post:
-        description: "list 또는 delete (계정 리셋 브랜치 전용)"
+      account:
+        description: "chart 또는 springrock (비우면 둘 다 일정대로)"
         required: false
-        default: "list"
+        default: ""
+      post:
+        description: "지금 바로 올릴 편 이름 / list / delete (delete 는 그 계정 게시물 전부 삭제)"
+        required: false
+        default: ""
 permissions:
-  contents: read
+  contents: write
+concurrency:
+  group: publish
+  cancel-in-progress: false
 jobs:
-  reset:
+  publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
-      - name: 게시물 목록/삭제
+      - name: 일시정지 확인
+        id: pause
+        run: if [ -f PAUSE ]; then echo "PAUSE 파일이 있어 쉬어요"; echo "skip=1" >> "$GITHUB_OUTPUT"; fi
+      - name: 일정 갱신 + 발행
+        if: steps.pause.outputs.skip != '1'
         env:
-          IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          MODE: ${{ github.event.inputs.post }}
-        run: python3 bot/ig_delete.py "$MODE"
+          TOKEN_CHART: ${{ secrets.IG_TOKEN }}
+          TOKEN_SPRINGROCK: ${{ secrets.IG_TOKEN_SPRINGROCK }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ONLY: ${{ github.event.inputs.account }}
+          POST_NOW: ${{ github.event.inputs.post }}
+        run: |
+          rc=0
+          for acct in chart springrock; do
+            [ -n "$ONLY" ] && [ "$ONLY" != "$acct" ] && continue
+            if [ "$acct" = chart ]; then tok="$TOKEN_CHART"; else tok="$TOKEN_SPRINGROCK"; fi
+            if [ -z "$tok" ]; then echo "[$acct] 토큰 없음 — 건너뜀"; continue; fi
+            export ACCOUNT=$acct IG_TOKEN="$tok"
+            echo "===== $acct ====="
+            case "$POST_NOW" in
+              list|delete) python3 bot/ig_delete.py "$POST_NOW"; continue ;;
+            esac
+            python3 bot/ig_publish.py plan
+            if [ -n "$POST_NOW" ]; then python3 bot/ig_publish.py publish "$POST_NOW" --go || rc=1
+            else python3 bot/ig_publish.py run --go || rc=1; fi
+            python3 bot/ig_publish.py plan
+          done
+          exit $rc
+      - name: 기록 저장
+        if: always() && steps.pause.outputs.skip != '1'
+        run: |
+          git config user.name "duckhoo-bot"
+          git config user.email "duckhoo-bot@users.noreply.github.com"
+          git add accounts/*/schedule.csv accounts/*/log.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "발행 기록 $(TZ=Asia/Seoul date '+%m/%d %H:%M')"
+          for i in 1 2 3; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done
