@@ -10,7 +10,7 @@ on:
         required: false
         default: ""
       post:
-        description: "지금 바로 올릴 편 이름 / list / delete (delete 는 그 계정 게시물 전부 삭제)"
+        description: "지금 바로 올릴 편 이름 / list / delete / whoami (delete 는 그 계정 게시물 전부 삭제)"
         required: false
         default: ""
 permissions:
@@ -45,6 +45,7 @@ jobs:
             echo "===== $acct ====="
             case "$POST_NOW" in
               list|delete) python3 bot/ig_delete.py "$POST_NOW"; continue ;;
+              whoami) python3 bot/ig_whoami.py; continue ;;
             esac
             python3 bot/ig_publish.py plan
             if [ -n "$POST_NOW" ]; then python3 bot/ig_publish.py publish "$POST_NOW" --go || rc=1
