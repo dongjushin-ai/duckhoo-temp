@@ -1,12 +1,21 @@
 {
- "at": "2026-12-05T08:25+09:00",
+ "at": "2026-12-05T08:28+09:00",
  "account": {
   "id": "17841429615047023",
   "followers_count": 0,
-  "media_count": 2,
+  "media_count": 3,
   "username": "chart.korea"
  },
  "media": [
+  {
+   "id": "18130466425657084",
+   "timestamp": "2026-12-04T23:28:21+0000",
+   "permalink": "https://www.instagram.com/p/Dgi4mz0kQWq/",
+   "like_count": 0,
+   "comments_count": 0,
+   "media_type": "CAROUSEL_ALBUM",
+   "title": "한국 취업자 1명은 1년에 평균 1,910시간 일해요(2023년). 20"
+  },
   {
    "id": "18136960489788813",
    "timestamp": "2026-12-04T11:26:08+0000",
@@ -26,5 +35,5 @@
    "title": "2025년 합계출산율은 0.80명으로 2년 연속 올랐어요. 다만 10년 "
   }
  ],
- "insights_error": "reach: GET https://graph.facebook.com/v25.0/18136960489788813/insights 실패 (400): {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+ "insights_error": "reach: GET https://graph.facebook.com/v25.0/18130466425657084/insights 실패 (400): {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
 }

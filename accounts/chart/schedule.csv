@@ -1,7 +1,7 @@
 ﻿date,time,type,folder,approved,status
 2026-12-04,12:00,carousel,인구_001_출산율10년,Y,published
 2026-12-04,20:00,carousel,건강_002_기대수명,Y,published
-2026-12-05,08:00,carousel,노동_003_일하는시간,Y,error
+2026-12-05,08:00,carousel,노동_003_일하는시간,Y,published
 2026-12-05,12:00,carousel,물가_004_10년전만원,Y,
 2026-12-05,20:00,carousel,인구_005_출생사망,Y,
 2026-12-06,08:00,carousel,음식_006_고기소비,Y,
