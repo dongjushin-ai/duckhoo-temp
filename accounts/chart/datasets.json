@@ -1,0 +1,6 @@
+[
+  {"name": "기준금리", "source": "ecos", "stat": "722Y001", "cycle": "M", "start": "201501", "end": "203012", "item": "0101000"},
+  {"name": "소비자물가지수", "source": "ecos", "stat": "901Y009", "cycle": "M", "start": "201501", "end": "203012", "item": "0"},
+  {"name": "합계출산율_시도", "source": "kosis", "orgId": "101", "tblId": "DT_1B81A21", "itmId": "ALL", "objL1": "ALL", "prdSe": "Y", "startPrdDe": "2015", "endPrdDe": "2030",
+   "note": "tblId 는 KOSIS 키 받은 뒤 통계표 ID 확인해서 고정"}
+]
