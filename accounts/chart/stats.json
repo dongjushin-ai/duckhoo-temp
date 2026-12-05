@@ -1,12 +1,21 @@
 {
- "at": "2026-12-05T08:28+09:00",
+ "at": "2026-12-05T12:26+09:00",
  "account": {
   "id": "17841429615047023",
   "followers_count": 0,
-  "media_count": 3,
+  "media_count": 4,
   "username": "chart.korea"
  },
  "media": [
+  {
+   "id": "17917581714561926",
+   "timestamp": "2026-12-05T03:25:58+0000",
+   "permalink": "https://www.instagram.com/p/DgjTzEBj1rk/",
+   "like_count": 0,
+   "comments_count": 0,
+   "media_type": "CAROUSEL_ALBUM",
+   "title": "10년 전 1만 원어치를 지금 사려면 12,290원이 들어요. 2015~"
+  },
   {
    "id": "18130466425657084",
    "timestamp": "2026-12-04T23:28:21+0000",
@@ -35,5 +44,5 @@
    "title": "2025년 합계출산율은 0.80명으로 2년 연속 올랐어요. 다만 10년 "
   }
  ],
- "insights_error": "reach: GET https://graph.facebook.com/v25.0/18130466425657084/insights 실패 (400): {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+ "insights_error": "reach: GET https://graph.facebook.com/v25.0/17917581714561926/insights 실패 (400): {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
 }
