@@ -1,12 +1,21 @@
 {
- "at": "2026-12-06T08:26+09:00",
+ "at": "2026-12-06T12:26+09:00",
  "account": {
   "id": "17841429615047023",
   "followers_count": 0,
-  "media_count": 6,
+  "media_count": 7,
   "username": "chart.korea"
  },
  "media": [
+  {
+   "id": "17987502062897412",
+   "timestamp": "2026-12-06T03:26:10+0000",
+   "permalink": "https://www.instagram.com/p/Dgl4nUImqCB/",
+   "like_count": 0,
+   "comments_count": 0,
+   "media_type": "CAROUSEL_ALBUM",
+   "title": "한국은행 기준금리가 연 3.25%가 됐어요. 2026년에만 세 번 올랐어"
+  },
   {
    "id": "18118571918158696",
    "timestamp": "2026-12-05T23:25:53+0000",
@@ -62,5 +71,5 @@
    "title": "2025년 합계출산율은 0.80명으로 2년 연속 올랐어요. 다만 10년 "
   }
  ],
- "insights_error": "reach: GET https://graph.facebook.com/v25.0/18118571918158696/insights 실패 (400): {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+ "insights_error": "reach: GET https://graph.facebook.com/v25.0/17987502062897412/insights 실패 (400): {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
 }
