@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T20:15+09:00",
+ "at": "2026-12-06T23:55+09:00",
  "account": {
   "id": "17841429615047023",
   "followers_count": 0,
@@ -8,9 +8,9 @@
  },
  "media": [
   {
-   "id": "18019725405002798",
-   "timestamp": "2026-12-06T11:15:11+0000",
-   "permalink": "https://www.instagram.com/p/DgmuSvfDEqX/",
+   "id": "18116807171613226",
+   "timestamp": "2026-12-06T14:55:31+0000",
+   "permalink": "https://www.instagram.com/p/DgnHhyAl7ER/",
    "like_count": 0,
    "comments_count": 0,
    "media_type": "CAROUSEL_ALBUM",
@@ -80,5 +80,5 @@
    "title": "2025년 합계출산율은 0.80명으로 2년 연속 올랐어요. 다만 10년 "
   }
  ],
- "insights_error": "reach: GET https://graph.facebook.com/v25.0/18019725405002798/insights 실패 (400): {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+ "insights_error": "reach: GET https://graph.facebook.com/v25.0/18116807171613226/insights 실패 (400): {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
 }
