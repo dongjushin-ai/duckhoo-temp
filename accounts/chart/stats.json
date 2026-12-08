@@ -1,12 +1,21 @@
 {
- "at": "2026-12-08T17:01+09:00",
+ "at": "2026-12-08T20:26+09:00",
  "account": {
   "id": "17841429615047023",
   "followers_count": 0,
-  "media_count": 13,
+  "media_count": 14,
   "username": "chart.korea"
  },
  "media": [
+  {
+   "id": "18112995502912585",
+   "timestamp": "2026-12-08T11:25:48+0000",
+   "permalink": "https://www.instagram.com/p/Dgr5GUZlyOY/",
+   "like_count": 0,
+   "comments_count": 0,
+   "media_type": "CAROUSEL_ALBUM",
+   "title": "한국 인구의 20.3%가 65세 이상이에요(2025년). 5명 중 1명꼴"
+  },
   {
    "id": "18125181752072793",
    "timestamp": "2026-12-08T03:25:59+0000",
@@ -125,5 +134,5 @@
    "title": "2025년 합계출산율은 0.80명으로 2년 연속 올랐어요. 다만 10년 "
   }
  ],
- "insights_error": "reach: GET https://graph.facebook.com/v25.0/18125181752072793/insights 실패 (400): {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+ "insights_error": "reach: GET https://graph.facebook.com/v25.0/18112995502912585/insights 실패 (400): {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
 }
