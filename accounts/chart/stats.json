@@ -1,12 +1,21 @@
 {
- "at": "2026-12-08T09:19+09:00",
+ "at": "2026-12-08T12:26+09:00",
  "account": {
   "id": "17841429615047023",
   "followers_count": 0,
-  "media_count": 12,
+  "media_count": 13,
   "username": "chart.korea"
  },
  "media": [
+  {
+   "id": "18125181752072793",
+   "timestamp": "2026-12-08T03:25:59+0000",
+   "permalink": "https://www.instagram.com/p/DgrCL3cF3Ht/",
+   "like_count": 0,
+   "comments_count": 0,
+   "media_type": "CAROUSEL_ALBUM",
+   "title": "가계빚이 2,030조 원이에요(2026년 9월 말 가계신용). 2016년"
+  },
   {
    "id": "18118977338028461",
    "timestamp": "2026-12-07T23:25:35+0000",
@@ -116,5 +125,5 @@
    "title": "2025년 합계출산율은 0.80명으로 2년 연속 올랐어요. 다만 10년 "
   }
  ],
- "insights_error": "reach: GET https://graph.facebook.com/v25.0/18118977338028461/insights 실패 (400): {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+ "insights_error": "reach: GET https://graph.facebook.com/v25.0/18125181752072793/insights 실패 (400): {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
 }
