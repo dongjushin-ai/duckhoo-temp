@@ -1,12 +1,21 @@
 {
- "at": "2026-12-10T00:47+09:00",
+ "at": "2026-12-10T08:26+09:00",
  "account": {
   "id": "17841429615047023",
   "followers_count": 0,
-  "media_count": 17,
+  "media_count": 18,
   "username": "chart.korea"
  },
  "media": [
+  {
+   "id": "18112214543202754",
+   "timestamp": "2026-12-09T23:25:53+0000",
+   "permalink": "https://www.instagram.com/p/DgvwTCbDyOU/",
+   "like_count": 0,
+   "comments_count": 0,
+   "media_type": "CAROUSEL_ALBUM",
+   "title": "한국인 1명에게 돌아가는 수산물은 1년에 52.9kg이에요(2024년)."
+  },
   {
    "id": "18133870847309557",
    "timestamp": "2026-12-09T11:25:53+0000",
@@ -132,16 +141,7 @@
    "comments_count": 0,
    "media_type": "CAROUSEL_ALBUM",
    "title": "10년 전 1만 원어치를 지금 사려면 12,290원이 들어요. 2015~"
-  },
-  {
-   "id": "18130466425657084",
-   "timestamp": "2026-12-04T23:28:21+0000",
-   "permalink": "https://www.instagram.com/p/Dgi4mz0kQWq/",
-   "like_count": 0,
-   "comments_count": 0,
-   "media_type": "CAROUSEL_ALBUM",
-   "title": "한국 취업자 1명은 1년에 평균 1,910시간 일해요(2023년). 20"
   }
  ],
- "insights_error": "reach: GET https://graph.facebook.com/v25.0/18133870847309557/insights 실패 (400): {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+ "insights_error": "reach: GET https://graph.facebook.com/v25.0/18112214543202754/insights 실패 (400): {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
 }
