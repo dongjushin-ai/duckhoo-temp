@@ -1,12 +1,21 @@
 {
- "at": "2026-12-09T16:27+09:00",
+ "at": "2026-12-09T20:26+09:00",
  "account": {
   "id": "17841429615047023",
   "followers_count": 0,
-  "media_count": 16,
+  "media_count": 17,
   "username": "chart.korea"
  },
  "media": [
+  {
+   "id": "18133870847309557",
+   "timestamp": "2026-12-09T11:25:53+0000",
+   "permalink": "https://www.instagram.com/p/Dgud5gLoYp5/",
+   "like_count": 0,
+   "comments_count": 0,
+   "media_type": "CAROUSEL_ALBUM",
+   "title": "한국 전기의 10.4%가 재생에너지로 만들어졌어요(2025년). 2015"
+  },
   {
    "id": "18115452713182855",
    "timestamp": "2026-12-09T03:25:43+0000",
@@ -132,16 +141,7 @@
    "comments_count": 0,
    "media_type": "CAROUSEL_ALBUM",
    "title": "한국 취업자 1명은 1년에 평균 1,910시간 일해요(2023년). 20"
-  },
-  {
-   "id": "18136960489788813",
-   "timestamp": "2026-12-04T11:26:08+0000",
-   "permalink": "https://www.instagram.com/p/Dghl9FBmI3U/",
-   "like_count": 0,
-   "comments_count": 0,
-   "media_type": "CAROUSEL_ALBUM",
-   "title": "한국인 기대수명은 83.6세예요(2024년). 2000년 75.9세에서 "
   }
  ],
- "insights_error": "reach: GET https://graph.facebook.com/v25.0/18115452713182855/insights 실패 (400): {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+ "insights_error": "reach: GET https://graph.facebook.com/v25.0/18133870847309557/insights 실패 (400): {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
 }
