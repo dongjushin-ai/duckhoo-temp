@@ -1,12 +1,21 @@
 {
- "at": "2026-12-09T08:25+09:00",
+ "at": "2026-12-09T12:25+09:00",
  "account": {
   "id": "17841429615047023",
   "followers_count": 0,
-  "media_count": 15,
+  "media_count": 16,
   "username": "chart.korea"
  },
  "media": [
+  {
+   "id": "18115452713182855",
+   "timestamp": "2026-12-09T03:25:43+0000",
+   "permalink": "https://www.instagram.com/p/Dgtm-GBjN0Y/",
+   "like_count": 0,
+   "comments_count": 0,
+   "media_type": "CAROUSEL_ALBUM",
+   "title": "서울 아파트값이 1년 새 12.9% 올랐어요(KB 아파트 매매가격지수, "
+  },
   {
    "id": "18020311442985948",
    "timestamp": "2026-12-08T23:25:44+0000",
@@ -132,16 +141,7 @@
    "comments_count": 0,
    "media_type": "CAROUSEL_ALBUM",
    "title": "한국인 기대수명은 83.6세예요(2024년). 2000년 75.9세에서 "
-  },
-  {
-   "id": "18383231848212339",
-   "timestamp": "2026-12-04T07:58:55+0000",
-   "permalink": "https://www.instagram.com/p/DghOQqpj7m6/",
-   "like_count": 0,
-   "comments_count": 0,
-   "media_type": "CAROUSEL_ALBUM",
-   "title": "2025년 합계출산율은 0.80명으로 2년 연속 올랐어요. 다만 10년 "
   }
  ],
- "insights_error": "reach: GET https://graph.facebook.com/v25.0/18020311442985948/insights 실패 (400): {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+ "insights_error": "reach: GET https://graph.facebook.com/v25.0/18115452713182855/insights 실패 (400): {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
 }
