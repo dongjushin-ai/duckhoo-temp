@@ -1,12 +1,21 @@
 {
- "at": "2026-12-10T12:25+09:00",
+ "at": "2026-12-10T20:25+09:00",
  "account": {
   "id": "17841429615047023",
   "followers_count": 0,
-  "media_count": 19,
+  "media_count": 20,
   "username": "chart.korea"
  },
  "media": [
+  {
+   "id": "17959646631319192",
+   "timestamp": "2026-12-10T11:25:43+0000",
+   "permalink": "https://www.instagram.com/p/DgxCsplEVrM/",
+   "like_count": 0,
+   "comments_count": 0,
+   "media_type": "CAROUSEL_ALBUM",
+   "title": "한국의 연평균 초미세먼지(PM2.5)는 21.9㎍/㎥이에요(2023년, "
+  },
   {
    "id": "18123899032758192",
    "timestamp": "2026-12-10T03:25:47+0000",
@@ -132,16 +141,7 @@
    "comments_count": 0,
    "media_type": "CAROUSEL_ALBUM",
    "title": "한국인 1명에게 돌아가는 고기는 1년에 86.3kg이에요(2024년). "
-  },
-  {
-   "id": "18122685443097452",
-   "timestamp": "2026-12-05T11:24:04+0000",
-   "permalink": "https://www.instagram.com/p/DgkKgyYmqB4/",
-   "like_count": 0,
-   "comments_count": 0,
-   "media_type": "CAROUSEL_ALBUM",
-   "title": "2024년 한국은 인구 1,000명당 아기가 4.7명 태어나고 7.0명이"
   }
  ],
- "insights_error": "reach: GET https://graph.facebook.com/v25.0/18123899032758192/insights 실패 (400): {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+ "insights_error": "reach: GET https://graph.facebook.com/v25.0/17959646631319192/insights 실패 (400): {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
 }
