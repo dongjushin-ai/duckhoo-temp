@@ -1,12 +1,21 @@
 {
- "at": "2026-12-10T10:17+09:00",
+ "at": "2026-12-10T12:25+09:00",
  "account": {
   "id": "17841429615047023",
   "followers_count": 0,
-  "media_count": 18,
+  "media_count": 19,
   "username": "chart.korea"
  },
  "media": [
+  {
+   "id": "18123899032758192",
+   "timestamp": "2026-12-10T03:25:47+0000",
+   "permalink": "https://www.instagram.com/p/DgwLwCRmA1W/",
+   "like_count": 0,
+   "comments_count": 0,
+   "media_type": "CAROUSEL_ALBUM",
+   "title": "2025년 고용률은 62.9%로 최근 10년 중 가장 높아요. 실업률은 "
+  },
   {
    "id": "18112214543202754",
    "timestamp": "2026-12-09T23:25:53+0000",
@@ -132,16 +141,7 @@
    "comments_count": 0,
    "media_type": "CAROUSEL_ALBUM",
    "title": "2024년 한국은 인구 1,000명당 아기가 4.7명 태어나고 7.0명이"
-  },
-  {
-   "id": "17917581714561926",
-   "timestamp": "2026-12-05T03:25:58+0000",
-   "permalink": "https://www.instagram.com/p/DgjTzEBj1rk/",
-   "like_count": 0,
-   "comments_count": 0,
-   "media_type": "CAROUSEL_ALBUM",
-   "title": "10년 전 1만 원어치를 지금 사려면 12,290원이 들어요. 2015~"
   }
  ],
- "insights_error": "reach: GET https://graph.facebook.com/v25.0/18112214543202754/insights 실패 (400): {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+ "insights_error": "reach: GET https://graph.facebook.com/v25.0/18123899032758192/insights 실패 (400): {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
 }
