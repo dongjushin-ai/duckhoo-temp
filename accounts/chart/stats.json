@@ -1,12 +1,21 @@
 {
- "at": "2026-12-12T12:58+09:00",
+ "at": "2026-12-12T20:26+09:00",
  "account": {
   "id": "17841429615047023",
   "followers_count": 0,
-  "media_count": 21,
+  "media_count": 22,
   "username": "chart.korea"
  },
  "media": [
+  {
+   "id": "18107483108430769",
+   "timestamp": "2026-12-12T11:26:09+0000",
+   "permalink": "https://www.instagram.com/p/Dg2MUMdDFvD/",
+   "like_count": 0,
+   "comments_count": 0,
+   "media_type": "CAROUSEL_ALBUM",
+   "title": "2025년 한국의 실질 GDP 성장률은 1.1%예요. 코로나19로 역성장"
+  },
   {
    "id": "18118550651131830",
    "timestamp": "2026-12-11T11:25:49+0000",
@@ -132,16 +141,7 @@
    "comments_count": 0,
    "media_type": "CAROUSEL_ALBUM",
    "title": "한국은 인구 1,000명당 병상이 12.8개예요(2022년). OECD "
-  },
-  {
-   "id": "17987502062897412",
-   "timestamp": "2026-12-06T03:26:10+0000",
-   "permalink": "https://www.instagram.com/p/Dgl4nUImqCB/",
-   "like_count": 0,
-   "comments_count": 0,
-   "media_type": "CAROUSEL_ALBUM",
-   "title": "한국은행 기준금리가 연 3.25%가 됐어요. 2026년에만 세 번 올랐어"
   }
  ],
- "insights_error": "reach: GET https://graph.facebook.com/v25.0/18118550651131830/insights 실패 (400): {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+ "insights_error": "reach: GET https://graph.facebook.com/v25.0/18107483108430769/insights 실패 (400): {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
 }
